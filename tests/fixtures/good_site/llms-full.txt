@@ -1,0 +1,3 @@
+# Full Agent Docs
+
+Markdown docs, examples, auth, pricing, CLI, SDK, and MCP links.

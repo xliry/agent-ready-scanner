@@ -1,0 +1,9 @@
+# Example Agent Guide
+
+- Docs: https://example.test/docs
+- API reference: https://example.test/api
+- Auth: https://example.test/auth.md
+- OpenAPI: https://example.test/openapi.json
+- Pricing: https://example.test/pricing
+- CLI: https://example.test/cli
+- MCP: https://example.test/mcp

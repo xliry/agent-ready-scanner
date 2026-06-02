@@ -1,0 +1,7 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>CLI</h1>
+    <p>Install with npm install example-cli, pip install example-cli, or brew install example.</p>
+  </body>
+</html>

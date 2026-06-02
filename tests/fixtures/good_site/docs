@@ -1,0 +1,9 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>Getting started</h1>
+    <a href="/docs/api.md">Markdown API docs</a>
+    <p>Quickstart, examples, tutorials, troubleshooting, and error codes.</p>
+    <p>Make your first API call with curl and Authorization: Bearer token.</p>
+  </body>
+</html>

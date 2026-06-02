@@ -1,0 +1,11 @@
+{
+  "resource": "https://api.example.test/",
+  "authorization_servers": ["https://example.test/"],
+  "agent_auth": {
+    "skill": "https://example.test/auth.md",
+    "register_uri": "https://example.test/agent/auth",
+    "claim_uri": "https://example.test/agent/auth/claim",
+    "revocation_uri": "https://example.test/agent/auth/revoke",
+    "identity_types_supported": ["anonymous", "identity_assertion"]
+  }
+}

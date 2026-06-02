@@ -1,0 +1,7 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>API reference</h1>
+    <p>Use curl to call the API. No OpenAPI schema is linked here.</p>
+  </body>
+</html>
