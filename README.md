@@ -1,3 +1,5 @@
+![Agent-Ready Scanner whiteboard explainer](assets/agent-ready-scanner-whiteboard.png)
+
 # Agent-Ready Readiness Scanner
 
 Like Lighthouse, but for AI agents.
